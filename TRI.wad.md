@@ -31,7 +31,6 @@ Rooms not in bold are not completed. Rooms in italics aren't started or just ide
   - **Chaingun (in open area)**
 4. Yellow Key (UAC Lobby and Public areas)
   - Reception Desk
-  - 
 
 ## Plan
 1. Start in Trident room
